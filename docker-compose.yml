@@ -1,0 +1,28 @@
+version: "3.9"
+
+services:
+  ict-buddy:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ict-buddy:latest
+    container_name: ict-buddy
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    ports:
+      - "3001:3000" # host:container
+    healthcheck:
+      test: ["CMD", "wget", "-qO", "-", "http://localhost:3000"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    # If you serve behind a reverse proxy, you can remove ports and attach a network
+    # networks:
+    #   - web
+
+# networks:
+#   web:
+#     external: true
+
