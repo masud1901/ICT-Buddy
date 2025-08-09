@@ -146,7 +146,7 @@ export default function Page() {
         { id: 2, title: 'Take Database Quiz', xp: 30, completed: false },
         { id: 3, title: 'Study for 30 minutes', xp: 25, completed: true },
     ];
-=======
+
 
     return (
         <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
@@ -164,7 +164,7 @@ export default function Page() {
                                 <p className="text-xs text-gray-500">Learning Made Simple & Fun</p>
                             </div>
                         </div>
-=======
+
 
                         {/* Navigation */}
                         <nav className="hidden md:flex space-x-8">
@@ -229,7 +229,7 @@ export default function Page() {
                                 💝 Support Us
                             </button>
                         </nav>
-=======
+
 
                         {/* User Stats */}
                         <div className="flex items-center space-x-4">
@@ -245,7 +245,7 @@ export default function Page() {
                                 Start Learning
                             </button>
                         </div>
-=======
+
                     </div>
                 </div>
             </header>
@@ -364,7 +364,7 @@ export default function Page() {
                                 ))}
                             </div>
                         </section>
-=======
+
 
                         {/* Stats Section */}
                         <section className="grid grid-cols-1 md:grid-cols-4 gap-8 py-16">
@@ -598,7 +598,7 @@ export default function Page() {
                         </div>
                     </div>
                 )}
-=======
+
 
                 {/* Instructors Tab */}
                 {activeTab === 'instructors' && (
@@ -659,7 +659,7 @@ export default function Page() {
                         </div>
                     </div>
                 )}
-=======
+
 
                 {/* Donation Tab */}
                 {activeTab === 'donation' && (
@@ -771,7 +771,7 @@ export default function Page() {
                         </div>
                     </div>
                 )}
-=======
+
             </main>
 
             {/* Footer */}
@@ -831,7 +831,7 @@ export default function Page() {
                     </div>
                 </div>
             </footer>
-=======
+
         </div>
     );
 }
